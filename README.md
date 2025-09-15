@@ -1,2 +1,4 @@
 # Project-Hangman
-A HAngman game using Python OOPs concept
+A Hangman game using Python OOPs concept
+Author-Agneel Sen
+College-KIIT DU
